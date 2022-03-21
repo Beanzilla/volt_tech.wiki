@@ -22,6 +22,23 @@ This block converts either Volts to LV, MV or HV or converts LV, MV or HV into V
 
 This block can consume, but can also produce.
 
+## Volt Link
+
+This block can transport Volts to another connected Volt Link, thus the crafting recipe gives you 2 Volt Links.
+
+There is an additional draw to the Volt grid based on the distance involved via the Volt Link.
+
+| Distance Range | Volts consumed when Volt Link active |
+|----------------|--------------------------------------|
+| 0-500 blocks   | 1 V per block |
+| 501-2500 blocks | 2 V per block |
+| 2501-5000 blocks | 3 V per block |
+| 5001 and greater | 4 V per block |
+
+> I.E. 2 Volt Links are exactly 240 blocks away (power draw of 240 V/s, using 1 V per block) / Another 2 Volt Links are exactly 1000 blocks away (power draw of 2000 V/s, using 2 V per block)
+
+A Volt Link can support transferring power to, transferring power from, and a bi-directional transferring power.
+
 ## Volt Burner
 
 This block produces Volts based on burnable items.
