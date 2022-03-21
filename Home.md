@@ -3,8 +3,9 @@ Welcome to the volt_tech wiki!
 ## Topics
 
 - [Producers](https://github.com/Beanzilla/volt_tech/wiki/Producers-List)
-- Consumers
+- [Consumers](https://github.com/Beanzilla/volt_tech/wiki/Consumers-list)
 - Storage
+- Replication
 - Basic Volt Tech Grid
 - Developers: Api
 - Developers: Contributing
