@@ -41,7 +41,7 @@ The Volt Capacitor can be upgraded via Tiers.
 | 2    | Reduces 2 V |
 | 3    | Reduces 4 V |
 
-The Volt Capacitor upgrades consuming `default:diamond_block` or `mcl_core`diamond_block`, depending on game detected.
+The Volt Capacitor upgrades consuming `default:diamond_block` or `mcl_core:diamond_block`, depending on game detected.
 
 \* The reduction in Volts consumed in waste can not be 0 V or lower, As in there must be a waste of Volts. (I.E. -2 V/s can't occur, just like 0 V/s can't occur, but 1 V/s can)
 
