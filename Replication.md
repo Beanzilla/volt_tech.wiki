@@ -1,3 +1,5 @@
+** Replication is a feature to be added, if it you see any of these Volt items/nodes they will be in a WIP state. **
+
 ## Volt Matter Tank
 
 A block which stores 1500 M of matter to be reordered into an item/node. (See Volt Dematerializer for obtaining matter)
