@@ -2,7 +2,7 @@ Welcome to the volt_tech wiki!
 
 ## Topics
 
-- Producers
+- [Producers](https://github.com/Beanzilla/volt_tech/wiki/Producers-List)
 - Consumers
 - Storage
 - Basic Volt Tech Grid
